@@ -1,3 +1,9 @@
+kebianos-dev-tools (1.5) Penguin; urgency=medium
+
+  * Actualizacion de empaquetado y correccion de errores
+
+ -- Danny <danny.mg302@gmail.com>  Thu, 31 Dec 2026 16:52:04 -0500
+
 kebianos-dev-tools (1.4) Penguin; urgency=medium
 
   * Cambio en copyright
