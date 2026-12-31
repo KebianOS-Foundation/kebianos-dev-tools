@@ -1,4 +1,16 @@
-kebianos-dev-tools (1.1) UNRELEASED; urgency=medium
+kebianos-dev-tools (1.3) Penguin; urgency=medium
+
+  * modificacion de dependencia
+
+ -- Danny <danny.mg302@gmail.com>  Wed, 30 Dec 2026 21:00:25 -0500
+
+kebianos-dev-tools (1.2) Penguin; urgency=medium
+
+  * Edicion de control
+
+ -- Danny <danny.mg302@gmail.com>  Wed, 30 Dec 2026 20:59:54 -0500
+
+kebianos-dev-tools (1.1) Penguin; urgency=medium
 
   * Initial release.
   * Añadido dhc y dh-make
