@@ -7,8 +7,6 @@ Build-Depends:
  debhelper-compat (= 13)
 Standards-Version: 4.7.2
 Homepage: https://github.com/KebianOS-Foundation/kebianos-dev-tools
-#Vcs-Browser: https://salsa.debian.org/debian/kebianos-dev-tools
-#Vcs-Git: https://salsa.debian.org/debian/kebianos-dev-tools.git
 
 Package: kebianos-dev-tools
 Architecture: all
@@ -16,8 +14,10 @@ Depends:
  ${misc:Depends},
  devscripts,
  build-essential,
- debhelper,
  live-build,
- dh-make
-Description: Herramientas de desarrollo para el equipo de KebianOS
- Herramientas nesesarias para desarrollar en KebianOS
+ dh-make,
+Recommends: kebianos-dev-tools-kirigami, debhelper
+Description: Herramientas de desarrollo para KebianOS (metapackage)
+ Este paquete es un metapackage que instala todas las herramientas y
+ utilidades necesarias para compilar, empaquetar y desarrollar software
+ nativo para KebianOS.

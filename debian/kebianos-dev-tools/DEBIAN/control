@@ -1,11 +1,14 @@
 Package: kebianos-dev-tools
-Version: 1.3
+Version: 1.4
 Architecture: all
 Maintainer: Danny <danny.mg302@gmail.com>
-Installed-Size: 11
-Depends: devscripts, build-essential, debhelper, live-build, dh-make
+Installed-Size: 9
+Depends: devscripts, build-essential, live-build, dh-make
+Recommends: kebianos-dev-tools-kirigami, debhelper
 Section: misc
 Priority: optional
 Homepage: https://github.com/KebianOS-Foundation/kebianos-dev-tools
-Description: Herramientas de desarrollo para el equipo de KebianOS
- Herramientas nesesarias para desarrollar en KebianOS
+Description: Herramientas de desarrollo para KebianOS (metapackage)
+ Este paquete es un metapackage que instala todas las herramientas y
+ utilidades necesarias para compilar, empaquetar y desarrollar software
+ nativo para KebianOS.
