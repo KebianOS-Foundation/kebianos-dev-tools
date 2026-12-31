@@ -1,23 +1,7 @@
-.PHONY: build clean build-clean install simualted
+all:
+	echo "Creando paquete"
 
-build:
-	mkdir -p build
-	cp -r debian build/
-	cd build && debuild -us -uc -b
+deb:
+	dpkg-buildpackage --no-sign
 
-clean:
-	rm -rf build *.build* *.changes *.deb
-
-build-clean:
-	rm -rf build *.build* *.changes *.deb
-	mkdir -p build
-	cp -r debian build/
-	cd build && debuild -us -uc -b
-
-install:
-	make build
-	sudo apt install ./kebianos*.deb -y
-
-simulated: 
-	make build
-	apt install -s ./kebianos*.deb
+.PHONY: all deb

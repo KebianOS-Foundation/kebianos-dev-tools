@@ -1,12 +1,24 @@
 Source: kebianos-dev-tools
-Section: utils
+Section: unknown
 Priority: optional
-Maintainer: Daniel Magon <danny.mg302@gmail.com>
-Build-Depends: debhelper-compat (= 13)
-Standards-Version: 4.7.0
+Maintainer: Danny <danny.mg302@gmail.com>
 Rules-Requires-Root: no
+Build-Depends:
+ debhelper-compat (= 13)
+Standards-Version: 4.7.2
+Homepage: <insert the upstream URL, if relevant>
+#Vcs-Browser: https://salsa.debian.org/debian/kebianos-dev-tools
+#Vcs-Git: https://salsa.debian.org/debian/kebianos-dev-tools.git
 
 Package: kebianos-dev-tools
 Architecture: all
-Depends: ${misc:Depends}, devscripts, build-essential, debhelper, live-build
-Description: Herramientas usadas para el desarrollo de Kebian OS
+Depends:
+ ${shlibs:Depends},
+ ${misc:Depends},
+ devscripts,
+ build-essential,
+ debhelper,
+ live-build,
+ dhc-make
+Description: Herramientas de desarrollo para el equipo de KebianOS
+ Herramientas nesesarias para desarrollar en KebianOS

@@ -1,5 +1,6 @@
-kebianos-dev-tools (1.0) stable; urgency=medium
+kebianos-dev-tools (1.1) UNRELEASED; urgency=medium
 
-  * Primer version de meta paquete de las herramientas de desarrollo usadas para la creacion de apps y debs para Kebianos
+  * Initial release.
+  * Añadido dhc y dh-make
 
- -- Daniel <danny.mg302@gmail.com>  Wed, 23 Dec 2026 22:24:00 -0500
+ -- Danny <danny.mg302@gmail.com>  Wed, 30 Dec 2026 20:07:17 -0500
